@@ -1718,3 +1718,7 @@ img[data-zoom] { cursor: zoom-in; }
   .xm-garland { bottom: -31px; }
 }
 @media (prefers-reduced-motion: reduce) { .xm-led, .xm-branch .xm-ball { animation: none; } }
+
+/* HydraVisoX (4. Behandlung, Bild rechts) */
+.bh-rev .bh-media .bh-main::before { inset: 24px 24px -24px -24px; }
+@media (max-width: 1000px) { .bh-rev.bh-bio .bh-main { margin: 0 0 0 18px; } .bh-rev.bh-bio .bh-main::before { inset: 16px 16px -16px -16px; } }
