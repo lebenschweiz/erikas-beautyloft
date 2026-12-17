@@ -1693,3 +1693,29 @@ img[data-zoom] { cursor: zoom-in; }
 @keyframes xs-swing { 0%, 100% { transform: rotate(18deg); } 50% { transform: rotate(-18deg); } }
 @media (max-width: 1000px) { .xm-santa { width: 54px; left: 4px; bottom: -68px; } }
 @media (prefers-reduced-motion: reduce) { .xm-santa { animation: none; } }
+
+/* Weihnachtsdeko (von snow.js eingefügt, nur 1.12.–6.1.) */
+.xm-garland { position: absolute; left: 0; right: 0; bottom: -23px; height: 24px; overflow: hidden; pointer-events: none; z-index: 2; }
+.xm-garland svg { display: block; }
+.xm-bulb { animation: xm-bulb 1.9s ease-in-out infinite; }
+.xm-bulb ellipse { filter: drop-shadow(0 0 3px var(--c)); }
+@keyframes xm-bulb { 0%, 100% { opacity: 1; } 50% { opacity: .35; } }
+.header .wordmark .wm-name { position: relative; }
+.xm-hat { position: absolute; left: -17px; top: -19px; width: 38px; transform: rotate(-22deg); pointer-events: none; filter: drop-shadow(0 2px 2px rgba(0,0,0,.2)); }
+.xm-hat svg { display: block; width: 100%; height: auto; }
+.gutschein { position: relative; overflow: hidden; }
+.xm-branch { position: absolute; top: 0; width: 230px; pointer-events: none; z-index: 1; }
+.xm-branch svg { display: block; width: 100%; height: auto; }
+.xm-branch-l { left: 0; }
+.xm-branch-r { right: 0; transform: scaleX(-1); }
+.xm-ball { transform-box: fill-box; }
+.xm-branch .xm-ball { animation: xm-ball 3s ease-in-out infinite; transform-origin: 50% 0; }
+.xm-branch .xm-ball:nth-of-type(2) { animation-delay: -1s; }
+.xm-branch .xm-ball:nth-of-type(3) { animation-delay: -2s; }
+@keyframes xm-ball { 0%, 100% { transform: rotate(5deg); } 50% { transform: rotate(-5deg); } }
+@media (max-width: 1000px) {
+  .xm-hat { width: 28px; left: -12px; top: -14px; }
+  .xm-branch { width: 130px; }
+  .xm-garland { bottom: -23px; }
+}
+@media (prefers-reduced-motion: reduce) { .xm-bulb, .xm-branch .xm-ball { animation: none; } }
