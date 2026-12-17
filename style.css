@@ -1723,3 +1723,5 @@ img[data-zoom] { cursor: zoom-in; }
 .bh-rev .bh-media .bh-main::before { inset: 24px 24px -24px -24px; }
 @media (max-width: 1000px) { .bh-rev.bh-bio .bh-main { margin: 0 0 0 18px; } .bh-rev.bh-bio .bh-main::before { inset: 16px 16px -16px -16px; } }
 .bh-gallery img:only-child { grid-column: 1 / -1; }
+.bh-inline-img { margin: 0 0 22px; }
+.bh-modern .bh-inline-img img { display: block; width: 100%; max-width: 420px; height: auto; margin: 0 auto; border-radius: 16px; box-shadow: 0 10px 26px rgba(47,42,37,.14); cursor: zoom-in; }
