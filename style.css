@@ -1616,3 +1616,5 @@ img[data-zoom] { cursor: zoom-in; }
 .bh-gallery { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin: 0 0 22px; }
 .bh-gallery img { width: 100%; height: 150px; object-fit: cover; border-radius: 12px; box-shadow: 0 8px 20px rgba(47, 42, 37, .12); cursor: zoom-in; }
 #biomicroneedling .bh-img::before { display: none; }
+.bh-video { margin: 0 0 16px; }
+.bh-video video { display: block; width: 100%; aspect-ratio: 16 / 9; border-radius: 14px; background: #111; box-shadow: 0 10px 26px rgba(47, 42, 37, .16); }
