@@ -12,19 +12,19 @@
     var gar = document.createElement('div');
     gar.className = 'xm-garland'; gar.setAttribute('aria-hidden', 'true');
     header.appendChild(gar);
-    var cols = ['#ff3b4e', '#ffd34d', '#3ddc84', '#4da3ff', '#ff8a3d'];
     var drawGarland = function () {
-      var w = header.clientWidth, step = w < 700 ? 34 : 44, n = Math.ceil(w / step), sv = '';
-      var p = 'M0 3';
-      for (var i = 0; i < n; i++) p += ' Q' + (i * step + step / 2) + ' 15 ' + ((i + 1) * step) + ' 3';
-      sv += '<path d="' + p + '" fill="none" stroke="#3b3025" stroke-width="1.3"/>';
-      for (i = 0; i < n; i++) {
-        var x = i * step + step / 2, c = cols[i % cols.length];
-        sv += '<g class="xm-bulb" style="--c:' + c + ';animation-delay:' + ((i % 5) * .37).toFixed(2) + 's">' +
-          '<rect x="' + (x - 2.2) + '" y="7.5" width="4.4" height="3.6" rx="1" fill="#4a4a4a"/>' +
-          '<ellipse cx="' + x + '" cy="15.5" rx="3.6" ry="5.4" fill="' + c + '"/></g>';
+      var w = header.clientWidth, step = w < 700 ? 90 : 140, n = Math.ceil(w / step), sag = w < 700 ? 10 : 13, sv = '', p = 'M0 2', dots = '';
+      for (var i = 0; i < n; i++) {
+        var x0 = i * step, cx = x0 + step / 2, x1 = x0 + step;
+        p += ' Q' + cx + ' ' + (2 + sag * 2) + ' ' + x1 + ' 2';
+        for (var k = 1; k < 7; k++) {
+          var t = k / 7, u = 1 - t, x = u * u * x0 + 2 * u * t * cx + t * t * x1, y = u * u * 2 + 2 * u * t * (2 + sag * 2) + t * t * 2;
+          dots += '<circle class="xm-led" cx="' + x.toFixed(1) + '" cy="' + (y + 1.6).toFixed(1) + '" r="' + (k % 3 ? 1.6 : 2.2) + '" style="animation-delay:' + (((i * 7 + k) * .43) % 3).toFixed(2) + 's"/>';
+        }
       }
-      gar.innerHTML = '<svg xmlns="' + NS + '" width="' + (n * step) + '" height="24" viewBox="0 0 ' + (n * step) + ' 24">' + sv + '</svg>';
+      sv = '<defs><linearGradient id="xmg" x1="0" x2="1"><stop offset="0" stop-color="#b8892a"/><stop offset=".5" stop-color="#f3d27a"/><stop offset="1" stop-color="#b8892a"/></linearGradient></defs>' +
+        '<path d="' + p + '" fill="none" stroke="url(#xmg)" stroke-width="1"/>' + dots;
+      gar.innerHTML = '<svg xmlns="' + NS + '" width="' + (n * step) + '" height="34" viewBox="0 0 ' + (n * step) + ' 34">' + sv + '</svg>';
     };
     drawGarland(); addEventListener('resize', drawGarland);
   }
