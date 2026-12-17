@@ -114,7 +114,6 @@
  "Stillzeit": "breastfeeding",
  "Influenza, ARVI, Erkältungen und Krankheiten dieser Art in aktiver Form": "influenza, respiratory infections, colds and similar illnesses in an active form",
  "Alter:": "Age:",
- "unter 18 Jahren (nur mit schriftlicher Einwilligung mindestens eines Elternteils oder Erziehungsberechtigten)": "under 18 (only with the written consent of at least one parent or legal guardian)",
  "Wie viele Sitzungen sind für die Laser-Haarentfernung notwendig?": "How many sessions are needed for laser hair removal?",
  "Die Anzahl der Sitzungen für die Laser-Haarentfernung hängt von mehreren Faktoren ab, darunter die zu behandelnde Körperregion, Haarfarbe und -typ, Hauttyp sowie individuelle körperliche Merkmale.": "The number of sessions depends on several factors, including the body area being treated, hair colour and type, skin type and individual physical characteristics.",
  "Durchschnittliche Anzahl der Sitzungen:": "Average number of sessions:",
@@ -318,5 +317,6 @@
  "mit Diodenlaser": "with Diode Laser",
  "auf die erste Sitzung": "on your first session",
  "Weihnachtsaktion: 20 % Rabatt auf die erste Sitzung bis 31. Dezember, jetzt buchen": "Christmas offer: 20% off your first session until 31 December, book now",
- "Die Dauer hängt von der Grösse des Areals ab: Die Achseln dauern etwa 5 Minuten, die Bikinizone etwa 10 Minuten, die Beine etwa 20 Minuten und die Arme etwa 10 Minuten. Der Behandlungsabstand beträgt, abhängig vom Areal, etwa vier bis sechs Wochen": "The duration depends on the size of the area: underarms take about 5 minutes, the bikini line about 10 minutes, the legs about 20 minutes and the arms about 10 minutes. Depending on the area, treatments are spaced about four to six weeks apart"
+ "Die Dauer hängt von der Grösse des Areals ab: Die Achseln dauern etwa 5 Minuten, die Bikinizone etwa 10 Minuten, die Beine etwa 20 Minuten und die Arme etwa 10 Minuten. Der Behandlungsabstand beträgt, abhängig vom Areal, etwa vier bis sechs Wochen": "The duration depends on the size of the area: underarms take about 5 minutes, the bikini line about 10 minutes, the legs about 20 minutes and the arms about 10 minutes. Depending on the area, treatments are spaced about four to six weeks apart",
+ "Wer jünger als 18 Jahre ist, kann nur behandelt werden, wenn ein Elternteil oder eine erziehungsberechtigte Person schriftlich zustimmt.": "Anyone under 18 can only be treated if a parent or legal guardian gives written consent."
 }

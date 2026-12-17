@@ -119,7 +119,6 @@
  "Stillzeit": "период грудного вскармливания",
  "Influenza, ARVI, Erkältungen und Krankheiten dieser Art in aktiver Form": "грипп, ОРВИ, простуда и подобные заболевания в активной форме",
  "Alter:": "Возраст:",
- "unter 18 Jahren (nur mit schriftlicher Einwilligung mindestens eines Elternteils oder Erziehungsberechtigten)": "до 18 лет (только с письменного согласия хотя бы одного из родителей или опекуна)",
  "Wie viele Sitzungen sind für die Laser-Haarentfernung notwendig?": "Сколько сеансов нужно для лазерной эпиляции?",
  "Die Anzahl der Sitzungen für die Laser-Haarentfernung hängt von mehreren Faktoren ab, darunter die zu behandelnde Körperregion, Haarfarbe und -typ, Hauttyp sowie individuelle körperliche Merkmale.": "Количество сеансов зависит от нескольких факторов: зоны, цвета и типа волос, типа кожи и индивидуальных особенностей организма.",
  "Durchschnittliche Anzahl der Sitzungen:": "Среднее количество сеансов:",
@@ -324,5 +323,6 @@
  "mit Diodenlaser": "диодным лазером",
  "auf die erste Sitzung": "на первый сеанс",
  "Weihnachtsaktion: 20 % Rabatt auf die erste Sitzung bis 31. Dezember, jetzt buchen": "Рождественская акция: скидка 20% на первый сеанс до 31 декабря, записаться",
- "Die Dauer hängt von der Grösse des Areals ab: Die Achseln dauern etwa 5 Minuten, die Bikinizone etwa 10 Minuten, die Beine etwa 20 Minuten und die Arme etwa 10 Minuten. Der Behandlungsabstand beträgt, abhängig vom Areal, etwa vier bis sechs Wochen": "Длительность зависит от размера зоны: подмышки занимают около 5 минут, бикини около 10 минут, ноги около 20 минут, руки около 10 минут. Интервал между процедурами, в зависимости от зоны, около четырёх–шести недель"
+ "Die Dauer hängt von der Grösse des Areals ab: Die Achseln dauern etwa 5 Minuten, die Bikinizone etwa 10 Minuten, die Beine etwa 20 Minuten und die Arme etwa 10 Minuten. Der Behandlungsabstand beträgt, abhängig vom Areal, etwa vier bis sechs Wochen": "Длительность зависит от размера зоны: подмышки занимают около 5 минут, бикини около 10 минут, ноги около 20 минут, руки около 10 минут. Интервал между процедурами, в зависимости от зоны, около четырёх–шести недель",
+ "Wer jünger als 18 Jahre ist, kann nur behandelt werden, wenn ein Elternteil oder eine erziehungsberechtigte Person schriftlich zustimmt.": "Если вам ещё нет 18 лет, процедура возможна только с письменного согласия одного из родителей или опекуна."
 }
