@@ -154,7 +154,6 @@
  "Nach jedem weiteren Eingriff erhöht sich dieser Prozentsatz.": "This percentage increases with each further treatment.",
  "Sie werden die Ergebnisse bereits nach der ersten Sitzung bemerken!": "You will notice the results after the first session!",
  "Wie lange dauert die Behandlung?": "How long does the treatment take?",
- "Die Behandlung eines einzelnen Areals hängt von dessen Grösse ab. Für die Achseln dauert etwa 10 Minuten, für die Bikinizone dauert die Behandlung etwa 15 Minuten, für Beine etwa 30 Minuten, für Hände 20 Minuten. Der Behandlungsabstand beträgt, abhängig vom Areal, etwa vier bis sechs Wochen": "The duration depends on the size of the area. Underarms take about 10 minutes, the bikini line about 15 minutes, legs about 30 minutes and arms 20 minutes. Depending on the area, treatments are about four to six weeks apart.",
  "Kann die Laser-Haarentfernung auch bei hellem oder rotem Haar durchgeführt werden?": "Can laser hair removal be done on light or red hair?",
  "Eine Laserhaarentfernung ist bei weissen, roten und grauen Haaren nicht möglich, da der Laser auf das Pigment Melanin abzielt, das in den Haaren enthalten ist. Melanin absorbiert die Lichtenergie des Lasers, wandelt sie in Wärme um und zerstört so den Haarfollikel, wodurch das weitere Haarwachstum verhindert wird.": "Laser hair removal is not possible on white, red or grey hair, because the laser targets melanin, the pigment contained in the hair. Melanin absorbs the light energy of the laser, converts it into heat and thus destroys the hair follicle, preventing further hair growth.",
  "Gründe, warum es nicht funktioniert:": "Why it does not work:",
@@ -318,5 +317,6 @@
  "Bauch": "Abdomen",
  "mit Diodenlaser": "with Diode Laser",
  "auf die erste Sitzung": "on your first session",
- "Weihnachtsaktion: 20 % Rabatt auf die erste Sitzung bis 31. Dezember, jetzt buchen": "Christmas offer: 20% off your first session until 31 December, book now"
+ "Weihnachtsaktion: 20 % Rabatt auf die erste Sitzung bis 31. Dezember, jetzt buchen": "Christmas offer: 20% off your first session until 31 December, book now",
+ "Die Dauer hängt von der Grösse des Areals ab: Die Achseln dauern etwa 5 Minuten, die Bikinizone etwa 10 Minuten, die Beine etwa 20 Minuten und die Arme etwa 10 Minuten. Der Behandlungsabstand beträgt, abhängig vom Areal, etwa vier bis sechs Wochen": "The duration depends on the size of the area: underarms take about 5 minutes, the bikini line about 10 minutes, the legs about 20 minutes and the arms about 10 minutes. Depending on the area, treatments are spaced about four to six weeks apart"
 }

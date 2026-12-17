@@ -159,7 +159,6 @@
  "Nach jedem weiteren Eingriff erhöht sich dieser Prozentsatz.": "С каждой следующей процедурой этот процент растёт.",
  "Sie werden die Ergebnisse bereits nach der ersten Sitzung bemerken!": "Вы заметите результат уже после первого сеанса!",
  "Wie lange dauert die Behandlung?": "Сколько длится процедура?",
- "Die Behandlung eines einzelnen Areals hängt von dessen Grösse ab. Für die Achseln dauert etwa 10 Minuten, für die Bikinizone dauert die Behandlung etwa 15 Minuten, für Beine etwa 30 Minuten, für Hände 20 Minuten. Der Behandlungsabstand beträgt, abhängig vom Areal, etwa vier bis sechs Wochen": "Время зависит от размера зоны. Подмышки — около 10 минут, бикини — около 15 минут, ноги — около 30 минут, руки — 20 минут. Интервал между процедурами, в зависимости от зоны, около четырёх–шести недель.",
  "Kann die Laser-Haarentfernung auch bei hellem oder rotem Haar durchgeführt werden?": "Можно ли делать лазерную эпиляцию на светлых или рыжих волосах?",
  "Eine Laserhaarentfernung ist bei weissen, roten und grauen Haaren nicht möglich, da der Laser auf das Pigment Melanin abzielt, das in den Haaren enthalten ist. Melanin absorbiert die Lichtenergie des Lasers, wandelt sie in Wärme um und zerstört so den Haarfollikel, wodurch das weitere Haarwachstum verhindert wird.": "Лазерная эпиляция невозможна на белых, рыжих и седых волосах, потому что лазер воздействует на пигмент меланин в волосе. Меланин поглощает энергию лазера, превращает её в тепло и разрушает фолликул, останавливая дальнейший рост волос.",
  "Gründe, warum es nicht funktioniert:": "Почему это не работает:",
@@ -324,5 +323,6 @@
  "Bauch": "Живот",
  "mit Diodenlaser": "диодным лазером",
  "auf die erste Sitzung": "на первый сеанс",
- "Weihnachtsaktion: 20 % Rabatt auf die erste Sitzung bis 31. Dezember, jetzt buchen": "Рождественская акция: скидка 20% на первый сеанс до 31 декабря, записаться"
+ "Weihnachtsaktion: 20 % Rabatt auf die erste Sitzung bis 31. Dezember, jetzt buchen": "Рождественская акция: скидка 20% на первый сеанс до 31 декабря, записаться",
+ "Die Dauer hängt von der Grösse des Areals ab: Die Achseln dauern etwa 5 Minuten, die Bikinizone etwa 10 Minuten, die Beine etwa 20 Minuten und die Arme etwa 10 Minuten. Der Behandlungsabstand beträgt, abhängig vom Areal, etwa vier bis sechs Wochen": "Длительность зависит от размера зоны: подмышки занимают около 5 минут, бикини около 10 минут, ноги около 20 минут, руки около 10 минут. Интервал между процедурами, в зависимости от зоны, около четырёх–шести недель"
 }
