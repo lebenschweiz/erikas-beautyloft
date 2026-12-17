@@ -1688,8 +1688,8 @@ img[data-zoom] { cursor: zoom-in; }
 @media (prefers-reduced-motion: reduce) { .xm-gift, .xm-gift-txt { animation: none; } }
 
 /* Weihnachtsmann hängt am Etikett und schaukelt mit */
-.xm-santa { position: absolute; z-index: 4; left: 14px; bottom: -78px; width: 62px; pointer-events: none; transform-origin: 50% 6px; animation: xs-swing 1.9s ease-in-out infinite; filter: drop-shadow(0 4px 4px rgba(0,0,0,.35)); }
+.xm-santa { position: absolute; z-index: 4; left: 10px; bottom: -110px; width: 84px; pointer-events: none; transform-origin: 50% 6px; animation: xs-swing 1.9s ease-in-out infinite; filter: drop-shadow(0 4px 4px rgba(0,0,0,.35)); }
 .xm-santa svg { display: block; width: 100%; height: auto; }
 @keyframes xs-swing { 0%, 100% { transform: rotate(18deg); } 50% { transform: rotate(-18deg); } }
-@media (max-width: 1000px) { .xm-santa { width: 40px; left: 6px; bottom: -50px; } }
+@media (max-width: 1000px) { .xm-santa { width: 54px; left: 4px; bottom: -68px; } }
 @media (prefers-reduced-motion: reduce) { .xm-santa { animation: none; } }
