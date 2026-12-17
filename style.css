@@ -1695,11 +1695,10 @@ img[data-zoom] { cursor: zoom-in; }
 @media (prefers-reduced-motion: reduce) { .xm-santa { animation: none; } }
 
 /* Weihnachtsdeko (von snow.js eingefügt, nur 1.12.–6.1.) */
-.xm-garland { position: absolute; left: 0; right: 0; bottom: -23px; height: 24px; overflow: hidden; pointer-events: none; z-index: 2; }
+.xm-garland { position: absolute; left: 0; right: 0; bottom: -31px; height: 34px; overflow: hidden; pointer-events: none; z-index: 2; }
 .xm-garland svg { display: block; }
-.xm-bulb { animation: xm-bulb 1.9s ease-in-out infinite; }
-.xm-bulb ellipse { filter: drop-shadow(0 0 3px var(--c)); }
-@keyframes xm-bulb { 0%, 100% { opacity: 1; } 50% { opacity: .35; } }
+.xm-led { fill: #fff6d8; filter: drop-shadow(0 0 2px #ffd977) drop-shadow(0 0 5px rgba(255,210,110,.8)); animation: xm-led 3s ease-in-out infinite; }
+@keyframes xm-led { 0%, 100% { opacity: 1; } 50% { opacity: .3; } }
 .header .wordmark .wm-name { position: relative; }
 .xm-hat { position: absolute; left: -17px; top: -19px; width: 38px; transform: rotate(-22deg); pointer-events: none; filter: drop-shadow(0 2px 2px rgba(0,0,0,.2)); }
 .xm-hat svg { display: block; width: 100%; height: auto; }
@@ -1716,6 +1715,6 @@ img[data-zoom] { cursor: zoom-in; }
 @media (max-width: 1000px) {
   .xm-hat { width: 28px; left: -12px; top: -14px; }
   .xm-branch { width: 130px; }
-  .xm-garland { bottom: -23px; }
+  .xm-garland { bottom: -31px; }
 }
-@media (prefers-reduced-motion: reduce) { .xm-bulb, .xm-branch .xm-ball { animation: none; } }
+@media (prefers-reduced-motion: reduce) { .xm-led, .xm-branch .xm-ball { animation: none; } }
