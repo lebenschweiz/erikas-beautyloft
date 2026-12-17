@@ -1599,3 +1599,8 @@ img[data-zoom] { cursor: zoom-in; }
 .promo.xmas .promo-tag, .promo.xmas .promo-pct, .promo.xmas .promo-txt { z-index: 2; }
 @media (max-width: 1000px) { .xm-sparkles i { width: 9px; height: 9px; } .xm-sparkles i:nth-child(2), .xm-sparkles i:nth-child(4) { width: 12px; height: 12px; } }
 @media (prefers-reduced-motion: reduce) { .xm-shine::before, .xm-sparkles i { animation: none; } .xm-sparkles i { opacity: .8; transform: none; } }
+
+/* Weihnachts-Etikett: Zeile «auf die erste Sitzung» */
+.promo.xmas .promo-txt.promo-first { color: #fff; font-size: 11px; letter-spacing: .6px; margin-top: 6px; }
+.promo.xmas .promo-first + .promo-txt { margin-top: 2px; }
+@media (max-width: 1000px) { .promo.xmas .promo-txt.promo-first { font-size: 7.5px; letter-spacing: .2px; margin-top: 3px; } }

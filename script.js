@@ -313,8 +313,8 @@ if (cmp) {
   range.addEventListener('input', () => set(range.value));
   document.querySelectorAll('.c-tabs button').forEach(b => b.addEventListener('click', () => {
     document.querySelectorAll('.c-tabs button').forEach(x => x.classList.toggle('on', x === b));
-    cmp.querySelector('.c-before').src = `img/vorher-nachher/split/${b.dataset.p}-vorher.jpg`;
-    cmp.querySelector('.c-after').src = `img/vorher-nachher/split/${b.dataset.p}-nachher.jpg`;
+    cmp.querySelector('.c-before').src = `/img/vorher-nachher/split/${b.dataset.p}-vorher.jpg`;
+    cmp.querySelector('.c-after').src = `/img/vorher-nachher/split/${b.dataset.p}-nachher.jpg`;
     range.value = 50; set(50);
   }));
 }
