@@ -392,3 +392,23 @@ document.querySelectorAll('.leistungen .media').forEach(m => {
   }), { rootMargin: '300px 0px' });
   vids.forEach(v => io.observe(v));
 })();
+
+/* Weihnachtsgeschenk: Klick öffnet das Geschenk und zeigt die Aktion */
+(function () {
+  var g = document.querySelector('.xm-gift'), t = document.querySelector('.promo.xmas');
+  if (!g || !t) return;
+  var opened = false;
+  try { opened = sessionStorage.getItem('xm-gift') === '1'; } catch (e) {}
+  if (opened) { g.hidden = true; t.classList.remove('xm-closed'); return; }
+  g.addEventListener('click', function () {
+    g.classList.add('open');
+    try { sessionStorage.setItem('xm-gift', '1'); } catch (e) {}
+    setTimeout(function () {
+      t.classList.remove('xm-closed'); t.classList.add('xm-pop');
+      t.addEventListener('animationend', function f(e) {
+        if (e.animationName === 'xg-pop') { t.classList.remove('xm-pop'); t.removeEventListener('animationend', f); }
+      });
+    }, 350);
+    setTimeout(function () { g.hidden = true; t.focus({ preventScroll: true }); }, 900);
+  });
+})();
