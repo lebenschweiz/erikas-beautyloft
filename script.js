@@ -206,7 +206,7 @@ if (zoomImgs.length) {
   document.body.appendChild(box);
   const big = box.querySelector('img');
   const open = img => {
-    big.src = img.currentSrc || img.src; big.alt = img.alt;
+    big.src = img.src; big.alt = img.alt;
     if (typeof box.showModal === 'function') box.showModal(); else window.open(big.src, '_blank');
   };
   box.addEventListener('click', () => box.close());

@@ -114,6 +114,8 @@ def build(page, lang, m, missing):
                 if name in ('href', 'src', 'poster', 'srcset'):
                     if 'wa.me/' in val:
                         return f'{name}="{translate_wa(val, m, missing)}"'
+                    if name == 'srcset':
+                        return f'{name}="' + ', '.join(fix_path(c.strip()) for c in val.split(',')) + '"'
                     return f'{name}="{fix_path(val)}"'
                 if name in ATTRS or (name == 'content' and META_CONTENT.match(p)):
                     k = norm(val)
