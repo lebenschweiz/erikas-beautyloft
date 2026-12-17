@@ -1618,3 +1618,10 @@ img[data-zoom] { cursor: zoom-in; }
 #biomicroneedling .bh-img::before { display: none; }
 .bh-video { margin: 0 0 16px; }
 .bh-video video { display: block; width: 100%; aspect-ratio: 16 / 9; border-radius: 14px; background: #111; box-shadow: 0 10px 26px rgba(47, 42, 37, .16); }
+
+/* Preisliste: Box «Gesicht» (Bio-Microneedling) */
+.preisliste { grid-template-areas: "zonen pakete" "zonen naegel" "zonen gesicht"; }
+.pb-gesicht { grid-area: gesicht; }
+@media (max-width: 1000px) { .preisliste { grid-template-areas: "zonen" "pakete" "naegel" "gesicht"; } }
+.bh-modern .bh-price { font-size: 15px; margin: 0 0 10px; }
+.bh-modern .bh-price b { color: var(--gold); font-weight: 600; }
