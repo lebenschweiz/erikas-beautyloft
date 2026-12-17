@@ -1,6 +1,6 @@
 // Chat-Assistentin: beantwortet häufige Fragen direkt auf der Website.
 // Kostenlos und ohne fremden Dienst: alle Antworten stehen hier (DE/EN/RU), nichts wird gesendet.
-// Bei Preisänderungen auch die Antworten unten anpassen (prices_laser, prices_nails, prices_bio).
+// Bei Preisänderungen auch die Antworten unten anpassen (prices_laser, prices_nails, prices_bio, prices_hydra).
 (function () {
   if (document.querySelector('.chat-fab')) return;
   const L = (document.documentElement.lang || 'de').slice(0, 2);
@@ -40,7 +40,7 @@
 
   // Themen: Knopf-Text, Stichwörter (klein geschrieben, Wortanfänge genügen), Antwort (HTML), Folgethemen
   const start0 = ['prices_laser', 'booking', 'sessions', 'prices_bio'];
-  const P = base + 'index.html#preise', F = base + 'index.html#faq', B = base + 'behandlungen.html#bio-faq';
+  const P = base + 'index.html#preise', F = base + 'index.html#faq', B = base + 'behandlungen.html#bio-faq', H = base + 'behandlungen.html#hydra-faq';
   const topics = {
     prices_laser: {
       btn: { de: 'Preise Laser', en: 'Laser prices', ru: 'Цены на лазер' },
@@ -218,12 +218,23 @@
       btn: { de: 'Bio-Microneedling', en: 'Bio-microneedling', ru: 'Биомикронидлинг' },
       kw: ['microneedl', 'needling', 'biopeel', 'gesicht', 'haut', 'poren', 'falten', 'akne', 'face', 'skin', 'pores', 'wrinkle', 'acne', 'лицо', 'лица', 'кож', 'пор', 'морщин', 'акне', 'микронидл', 'биопил'],
       a: {
-        de: '✨ <b>Bio-Microneedling BiopeelX</b>: Feine natürliche Spikulen aus Meeresschwämmen werden mit einem Pflege-Liquid sanft einmassiert, ganz ohne Nadeln. Das Hautbild wirkt feiner, glatter und frischer.<ul><li>Premium (grün) für ölige Haut, Poren, Unreinheiten: 120 CHF</li><li>Blue Series (blau) für empfindliche, trockene, fahle Haut: 140 CHF</li></ul>Kur: 4 Termine im Wochenabstand, danach 1× pro Monat. Leichte Rötung bis 3 Tage ist normal. Nicht bei Allergie gegen Meeresbestandteile oder in der Schwangerschaft.<br><a href="${B}">Mehr dazu</a>',
-        en: '✨ <b>Bio-microneedling BiopeelX</b>: fine natural sea-sponge spicules are gently massaged into the skin with a care liquid, no needles at all. The skin looks finer, smoother and fresher.<ul><li>Premium (green) for oily skin, pores, blemishes: 120 CHF</li><li>Blue Series (blue) for sensitive, dry, dull skin: 140 CHF</li></ul>Course: 4 sessions one week apart, then once a month. Slight redness for up to 3 days is normal. Not with an allergy to marine ingredients or during pregnancy.<br><a href="${B}">Learn more</a>',
-        ru: '✨ <b>Биомикронидлинг BiopeelX</b>: мелкие натуральные спикулы морской губки с ухаживающей жидкостью мягко втираются в кожу, без игл. Кожа выглядит ровнее, глаже и свежее.<ul><li>Premium (зелёная серия) для жирной кожи, пор, высыпаний: 120 CHF</li><li>Blue Series (синяя серия) для чувствительной, сухой, тусклой кожи: 140 CHF</li></ul>Курс: 4 процедуры раз в неделю, затем 1 раз в месяц. Лёгкое покраснение до 3 дней нормально. Нельзя при аллергии на морские компоненты и во время беременности.<br><a href="${B}">Подробнее</a>'
+        de: `✨ <b>Bio-Microneedling BiopeelX</b>: Feine natürliche Spikulen aus Meeresschwämmen werden mit einem Pflege-Liquid sanft einmassiert, ganz ohne Nadeln. Das Hautbild wirkt feiner, glatter und frischer.<ul><li>Premium (grün) für ölige Haut, Poren, Unreinheiten: 120 CHF</li><li>Blue Series (blau) für empfindliche, trockene, fahle Haut: 140 CHF</li></ul>Kur: 4 Termine im Wochenabstand, danach 1× pro Monat. Leichte Rötung bis 3 Tage ist normal. Nicht bei Allergie gegen Meeresbestandteile oder in der Schwangerschaft.<br><a href="${B}">Mehr dazu</a>`,
+        en: `✨ <b>Bio-microneedling BiopeelX</b>: fine natural sea-sponge spicules are gently massaged into the skin with a care liquid, no needles at all. The skin looks finer, smoother and fresher.<ul><li>Premium (green) for oily skin, pores, blemishes: 120 CHF</li><li>Blue Series (blue) for sensitive, dry, dull skin: 140 CHF</li></ul>Course: 4 sessions one week apart, then once a month. Slight redness for up to 3 days is normal. Not with an allergy to marine ingredients or during pregnancy.<br><a href="${B}">Learn more</a>`,
+        ru: `✨ <b>Биомикронидлинг BiopeelX</b>: мелкие натуральные спикулы морской губки с ухаживающей жидкостью мягко втираются в кожу, без игл. Кожа выглядит ровнее, глаже и свежее.<ul><li>Premium (зелёная серия) для жирной кожи, пор, высыпаний: 120 CHF</li><li>Blue Series (синяя серия) для чувствительной, сухой, тусклой кожи: 140 CHF</li></ul>Курс: 4 процедуры раз в неделю, затем 1 раз в месяц. Лёгкое покраснение до 3 дней нормально. Нельзя при аллергии на морские компоненты и во время беременности.<br><a href="${B}">Подробнее</a>`
       },
       actions: ['wa'],
-      next: ['prices_laser', 'prices_nails']
+      next: ['prices_hydra', 'prices_laser']
+    },
+    prices_hydra: {
+      btn: { de: 'Aqua Peel', en: 'Aqua Peel', ru: 'Aqua Peel' },
+      kw: ['hydra', 'hydro', 'facial', 'aqua', 'peel', 'аква', 'пилинг', 'tiefenreinigung', 'mitesser', 'feuchtigkeit', 'blackhead', 'moistur', 'гидро', 'фейшл', 'чистк', 'черн', 'увлажн'],
+      a: {
+        de: `💧 <b>Aqua Peel HydraVisoX</b>: Tiefenreinigung mit Wasser und sanftem Vakuum (Aqua Peel), danach Pflege mit Ultraschall, Radiofrequenz oder Micro Lift. Für Poren, Mitesser, müde oder trockene Haut, ohne Ausfallzeit.<ul><li>Preis: 150 CHF pro Behandlung</li></ul>Kur: 4–6 Behandlungen alle 2–4 Wochen, danach 1× pro Monat.<br><a href="${H}">Mehr dazu</a>`,
+        en: `💧 <b>Aqua Peel HydraVisoX</b>: deep cleansing with water and gentle vacuum (Aqua Peel), then care with ultrasound, radio frequency or micro lift. For pores, blackheads, tired or dry skin, no downtime.<ul><li>Price: 150 CHF per treatment</li></ul>Course: 4–6 treatments every 2–4 weeks, then once a month.<br><a href="${H}">Learn more</a>`,
+        ru: `💧 <b>Aqua Peel HydraVisoX</b>: глубокое очищение водой и мягким вакуумом (Aqua Peel), затем уход ультразвуком, радиочастотой или микролифтингом. Для пор, чёрных точек, уставшей или сухой кожи, без восстановления.<ul><li>Цена: 150 CHF за процедуру</li></ul>Курс: 4–6 процедур каждые 2–4 недели, затем 1 раз в месяц.<br><a href="${H}">Подробнее</a>`
+      },
+      actions: ['wa'],
+      next: ['prices_bio', 'prices_laser']
     },
     voucher: {
       btn: { de: 'Gutschein', en: 'Gift voucher', ru: 'Подарочный сертификат' },
@@ -270,7 +281,7 @@
     }
   };
   const start = ['prices_laser', 'xmas', 'booking', 'sessions', 'prices_bio', 'prices_nails', 'hours', 'location'].filter(k => k !== 'xmas' || xmasActive);
-  const menu = ['prices_laser', 'prices_nails', 'prices_bio', 'booking', 'sessions', 'pain', 'prep', 'after', 'contra', 'pregnant', 'tattoo', 'haircolor', 'safety', 'duration', 'voucher', 'hours', 'location', 'contact'];
+  const menu = ['prices_laser', 'prices_nails', 'prices_bio', 'prices_hydra', 'booking', 'sessions', 'pain', 'prep', 'after', 'contra', 'pregnant', 'tattoo', 'haircolor', 'safety', 'duration', 'voucher', 'hours', 'location', 'contact'];
 
   // Aussehen
   const css = `
@@ -428,6 +439,7 @@ ${festive ? '<div class="chat-fest"></div>' : ''}<div class="chat-log" aria-live
     // Laser-Preis vs. Nägel/Bio: Preisfrage mit Nägeln oder Gesicht → dorthin
     if (best === 'prices_laser') {
       if (/manik|nägel|nagel|gel|nail|маник|ногт/.test(t)) best = 'prices_nails';
+      else if (/hydra|hydro|facial|aqua|гидро|фейшл/.test(t)) best = 'prices_hydra';
       else if (/needl|biopeel|gesicht|face|лиц|микронид/.test(t)) best = 'prices_bio';
     }
     return best;
