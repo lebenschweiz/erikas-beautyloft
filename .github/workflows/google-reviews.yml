@@ -1,0 +1,25 @@
+name: Google-Bewertungen aktualisieren
+on:
+  schedule:
+    - cron: '17 4 * * *'   # täglich ca. 5:17 Uhr Schweizer Zeit
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Bewertungen von Google holen
+        env:
+          GOOGLE_PLACES_KEY: ${{ secrets.GOOGLE_PLACES_KEY }}
+        run: python3 tools/google_reviews.py
+      - name: Änderungen speichern
+        run: |
+          if [ -n "$(git status --porcelain)" ]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add -A
+            git commit -m "Google-Bewertungen aktualisiert"
+            git push
+          fi
