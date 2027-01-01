@@ -50,15 +50,15 @@
         en: `<b>Laser hair removal</b> (women only), per session:<ul><li>Underarms 45 CHF</li><li>Bikini line 45 CHF</li><li>Bikini incl. intimate area 65 CHF</li><li>Full arms 55 CHF</li><li>Abdomen 65 CHF</li><li>Back 85 CHF</li><li>Legs up to &amp; incl. knee 90 CHF</li><li>Full legs 110 CHF</li></ul><b>Packages:</b> full intimate + underarms 100 CHF · + half legs 170 CHF · + full legs 190 CHF · full body (5 zones) 250 CHF.<br><a href="${P}">See all prices</a>`,
         ru: `<b>Лазерная эпиляция</b> (только для женщин), за сеанс:<ul><li>Подмышки 45 CHF</li><li>Бикини 45 CHF</li><li>Глубокое бикини 65 CHF</li><li>Руки полностью 55 CHF</li><li>Живот 65 CHF</li><li>Спина 85 CHF</li><li>Ноги до колена включительно 90 CHF</li><li>Ноги полностью 110 CHF</li></ul><b>Пакеты:</b> глубокое бикини + подмышки 100 CHF · + голени 170 CHF · + ноги полностью 190 CHF · всё тело (5 зон) 250 CHF.<br><a href="${P}">Все цены</a>`
       },
-      next: ['xmas', 'sessions', 'booking']
+      next: ['sessions', 'booking']
     },
     xmas: {
-      btn: { de: 'Weihnachtsaktion', en: 'Christmas offer', ru: 'Рождественская акция' },
+      btn: { de: 'Aktionen', en: 'Offers', ru: 'Акции' },
       kw: ['aktion', 'rabatt', 'angebot', 'weihnacht', 'prozent', '%', 'discount', 'offer', 'sale', 'christmas', 'promo', 'скидк', 'акци', 'рождеств', 'новогод', 'процент'],
       a: {
-        de: xmasActive ? '🎁 <b>Weihnachtsaktion:</b> Bis 31. Dezember erhalten Sie <b>20 % Rabatt</b> auf die Laser-Haarentfernung. Einfach Termin anfragen und die Aktion erwähnen.' : 'Aktuelle Aktionen finden Sie auf der Startseite. Fragen Sie Erika gerne direkt nach Angeboten.',
-        en: xmasActive ? '🎁 <b>Christmas offer:</b> until 31 December you get <b>20% off</b> laser hair removal. Just request an appointment and mention the offer.' : 'Current offers are shown on the homepage. Feel free to ask Erika directly.',
-        ru: xmasActive ? '🎁 <b>Рождественская акция:</b> до 31 декабря <b>скидка 20 %</b> на лазерную эпиляцию. Просто запишитесь и упомяните акцию.' : 'Актуальные акции на главной странице. Спросите Эрику напрямую.'
+        de: xmasActive ? '🎁 <b>Weihnachtsaktion:</b> Bis 31. Dezember erhalten Sie <b>20 % Rabatt</b> auf die Laser-Haarentfernung. Einfach Termin anfragen und die Aktion erwähnen.' : 'Im Moment läuft keine Aktion. Fragen Sie Erika gerne direkt nach Angeboten.',
+        en: xmasActive ? '🎁 <b>Christmas offer:</b> until 31 December you get <b>20% off</b> laser hair removal. Just request an appointment and mention the offer.' : 'There is no special offer at the moment. Feel free to ask Erika directly.',
+        ru: xmasActive ? '🎁 <b>Рождественская акция:</b> до 31 декабря <b>скидка 20 %</b> на лазерную эпиляцию. Просто запишитесь и упомяните акцию.' : 'Сейчас акций нет. Спросите Эрику напрямую.'
       },
       next: ['booking', 'prices_laser', 'voucher']
     },
@@ -245,7 +245,7 @@
         ru: '🎁 <b>Подарочные сертификаты</b> на любую сумму или на определённую процедуру, красивой открыткой или в электронном виде. Отличный подарок на Рождество! Заказ через WhatsApp.'
       },
       actions: ['wa'],
-      next: ['xmas', 'prices_laser']
+      next: ['prices_laser']
     },
     greet: {
       btn: { de: 'Hallo', en: 'Hello', ru: 'Привет' },
